@@ -1,0 +1,126 @@
+<!DOCTYPE html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MDB · Tabla anual 2026</title>
+<style>
+@page{size:120mm 232mm;margin:0}
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--bg:#0a0a12;--card:#15151f;--line:#262636;--tx:#f2f2f7;--mut:#8d8da3;--pur:#8b5cf6;--lime:#c6ff3d;--s:#c6ff3d;--m:#ffb020;--p:#5cc8ff;--b:#ff5c7a}
+html{background:var(--bg);-webkit-print-color-adjust:exact;print-color-adjust:exact}
+body{font-family:-apple-system,"SF Pro Display","Helvetica Neue",Arial,sans-serif;color:var(--tx);background:var(--bg);max-width:480px;margin:0 auto;line-height:1.35}
+section{padding:34px 22px 30px;border-bottom:1px solid var(--line);position:relative}
+.k{font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--pur);font-weight:700;margin-bottom:8px}
+h1{font-size:64px;line-height:.9;font-weight:900;letter-spacing:-.03em}
+h2{font-size:30px;line-height:1;font-weight:900;letter-spacing:-.02em;margin-bottom:6px}
+.sub{color:var(--mut);font-size:14px;margin-bottom:20px}
+.cover{min-height:232mm;display:flex;flex-direction:column;justify-content:space-between;background:radial-gradient(120% 60% at 80% 0%,#3b1d8f 0%,transparent 60%),radial-gradient(90% 50% at 0% 100%,#28400a 0%,transparent 60%),var(--bg)}
+.cover h1 span{color:var(--lime)}
+.cover .big{font-size:120px;font-weight:900;letter-spacing:-.05em;line-height:.8;color:transparent;-webkit-text-stroke:2px var(--pur)}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:22px}
+.stat{background:#ffffff10;border:1px solid #ffffff1a;border-radius:14px;padding:12px 8px;text-align:center}
+.stat b{display:block;font-size:28px;font-weight:900}.stat i{font-style:normal;font-size:10.5px;color:var(--mut);text-transform:uppercase;letter-spacing:.08em}
+.row{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:14px 16px;margin-bottom:10px;cursor:pointer;position:relative;overflow:hidden}
+.row .top{display:flex;align-items:center;gap:12px}
+.pos{font-size:26px;width:34px;text-align:center}
+.nm{font-size:21px;font-weight:800;flex:1}.nm small{display:block;font-size:11.5px;font-weight:500;color:var(--mut);margin-top:1px}
+.tt{font-size:34px;font-weight:900;letter-spacing:-.03em}
+.bar{height:7px;border-radius:9px;background:#ffffff12;margin-top:10px;overflow:hidden}.bar i{display:block;height:100%;border-radius:9px}
+.det[hidden]{display:none}.det{display:grid;grid-template-columns:1fr 1fr;gap:4px 14px;margin-top:12px;font-size:12.5px;color:var(--mut)}
+.det b{color:var(--tx);float:right}
+.row.last{border-color:#ff5c7a88;background:linear-gradient(90deg,#3a0f1a,#15151f 70%)}
+.tag{display:inline-block;font-size:10px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;background:var(--b);color:#200;padding:3px 8px;border-radius:99px;margin-top:8px}
+.chips{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:14px}
+.chip{border:1px solid var(--line);background:var(--card);color:var(--tx);border-radius:99px;padding:7px 13px;font-size:13px;font-weight:700;cursor:pointer}
+.chip.on{background:var(--tx);color:#000}
+.ev{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:11px 13px;margin-bottom:7px;break-inside:avoid;display:grid;grid-template-columns:44px 1fr auto;gap:10px;align-items:center}
+.ev.full{border-color:#c6ff3d66}.ev.dim{opacity:.28}
+.ev .d{font-size:12px;font-weight:800;color:var(--mut)}
+.ev .f{font-size:14.5px;font-weight:800;line-height:1.15}.ev .f small{display:block;font-weight:500;font-size:11px;color:var(--mut);margin-top:2px}
+.dots{display:flex;gap:4px}
+.dot{width:23px;height:23px;border-radius:50%;font-size:10.5px;font-weight:900;display:flex;align-items:center;justify-content:center;color:#000;position:relative}
+.dot.no{background:transparent!important;border:1.5px dashed #55556a;color:#55556a}
+.dot.vi{background:transparent!important;border:1.5px solid #5c7cff;color:#8fa6ff}
+.dot.an{opacity:.55}.dot.bl{visibility:hidden}
+.dot.af:after{content:"";position:absolute;inset:-4px;border:2px solid var(--pur);border-radius:50%}
+.badge{font-size:9.5px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--lime)}
+.leg{font-size:11px;color:var(--mut);display:flex;flex-wrap:wrap;gap:6px 14px;margin:4px 0 14px}.leg span{display:flex;align-items:center;gap:5px}.leg .dot{width:15px;height:15px;font-size:0}
+.aw{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.a{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px 12px}
+.a .e{font-size:26px}.a .t{font-size:10.5px;text-transform:uppercase;letter-spacing:.1em;color:var(--mut);font-weight:700;margin:6px 0 2px}.a .w{font-size:18px;font-weight:900}.a .c{font-size:11.5px;color:var(--mut);margin-top:2px}
+.a.vote{border-style:dashed}.a.vote .w{color:var(--mut);font-size:14px}
+.case{background:linear-gradient(180deg,#2a0b14,#0a0a12 55%)}
+.nums{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:16px}
+.num{background:#ffffff0d;border:1px solid #ffffff1a;border-radius:14px;padding:12px}.num b{font-size:26px;font-weight:900;display:block}.num i{font-style:normal;font-size:11.5px;color:var(--mut)}
+.col h3{font-size:13px;text-transform:uppercase;letter-spacing:.14em;margin:14px 0 8px}
+.col li{list-style:none;font-size:13.5px;padding:8px 0 8px 22px;border-top:1px solid var(--line);position:relative}.col li:before{position:absolute;left:0}
+.con li:before{content:"✕";color:var(--b)}.pro li:before{content:"✓";color:var(--lime)}
+.q{margin-top:18px;border:2px solid var(--tx);border-radius:18px;padding:16px;text-align:center}.q b{font-size:20px;font-weight:900;display:block;margin-bottom:10px}
+.vb{display:flex;gap:8px}.vb button{flex:1;font:inherit;font-weight:800;font-size:15px;padding:12px;border-radius:12px;border:0;cursor:pointer}
+.vb .y{background:var(--lime);color:#000}.vb .n{background:var(--b);color:#200}.vr{margin-top:10px;font-size:13px;color:var(--mut);min-height:18px}
+.rules{font-size:13px}.rules div{display:flex;justify-content:space-between;padding:8px 0;border-top:1px solid var(--line)}.rules b{color:var(--lime)}
+.foot{color:var(--mut);font-size:11px;margin-top:18px}
+@media print{body{max-width:none}section{break-after:page;border:0;min-height:232mm}.tl{min-height:0}.chips,.vb,.vr,#tap{display:none}.det{display:grid!important}.q{display:none}.row{cursor:default;break-inside:avoid;padding:10px 14px;margin-bottom:7px}.det{margin-top:7px;font-size:11.5px;gap:2px 14px}.tt{font-size:30px}.a,.num{break-inside:avoid}}
+
+:root{--bg:#f6f5f1;--card:#fff;--line:#e4e2da;--tx:#16161a;--mut:#77756d;--pur:#77756d;--lime:#16161a;--s:#2f6bff;--m:#e08a00;--p:#12a67a;--b:#e5484d}
+html,body{background:var(--bg)}
+section{border-bottom:0;padding:40px 24px 14px}
+h1{font-size:52px}h2{font-size:26px}
+.k{letter-spacing:.16em;font-weight:600}
+.cover{background:var(--bg);min-height:auto;padding-top:60px;display:block}.cover .big{display:none}.cover h1 span{color:var(--mut)}
+.stat{background:var(--card);border-color:var(--line)}.stat b{font-size:24px}
+.row{border-radius:14px;padding:14px 16px}.row.last{background:var(--card);border-color:var(--b)}
+.tag{background:transparent;color:var(--b);padding:0;margin-top:8px}
+.bar{background:var(--line);height:4px}
+.pos{font-size:15px;font-weight:800;color:var(--mut);width:20px}.tt{font-size:30px}
+.chip{background:transparent}.chip.on{background:var(--tx);color:#fff;border-color:var(--tx)}
+.ev{border:0;border-bottom:1px solid var(--line);border-radius:0;background:transparent;padding:11px 0;margin:0}.ev.full{border-color:var(--line)}
+.badge{color:var(--mut)!important;font-weight:600;letter-spacing:.02em;text-transform:none;font-size:11.5px}
+.dot{width:20px;height:20px;color:#fff;font-size:10px}.dot.no{border:1.5px solid var(--line);color:transparent}.dot.vi{border:1.5px solid var(--line);color:var(--mut)}
+.dot.af:after{border:1.5px solid var(--tx);inset:-3.5px}
+.leg .dot{background:var(--mut)!important}.leg .dot.no,.leg .dot.vi{background:transparent!important}
+.a{border-radius:14px}.a .e{display:none}.a .t{margin-top:0}.a.vote{border-style:solid;opacity:.55}
+.case{background:var(--bg)}.num{background:var(--card);border-color:var(--line)}.num b{font-size:22px}
+.col h3{color:var(--mut)!important;font-size:12px}.con li:before{color:var(--b)}.pro li:before{color:var(--p)}
+.q{border:1px solid var(--line);background:var(--card)}.q b{font-size:18px}
+.vb .y{background:var(--tx);color:#fff}.vb .n{background:transparent;border:1px solid var(--tx);color:var(--tx)}
+.rules b{color:var(--tx)}
+.bx{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin-bottom:8px;break-inside:avoid}.bh{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:4px}.bh b{font-size:16px}.bh i{font-style:normal;font-weight:800;font-size:15px}.bx p{font-size:13px;color:var(--mut)}.bx .who{color:var(--tx);margin-top:6px;font-weight:600}
+@media print{.cover{min-height:232mm;padding-top:90px}}
+</style></head><body>
+<section class="cover"><div><div class="k">Rockstar MDB Awards</div><h1>Tabla<br>anual<br><span>2026</span></h1></div>
+<div><div class="big">MDB</div><p class="sub" style="margin:18px 0 0">Quién fue, quién faltó y quién se quedó al after.</p><div class="stats" id="st"></div></div></section>
+<section><div class="k">01 · La tabla</div><h2>Posiciones finales</h2><p class="sub" id="tap">Tocá un nombre para ver de dónde salen sus puntos.</p><div id="rk"></div></section>
+<section class="tl"><div class="k">02 · Noche por noche</div><h2>Todas las fiestas</h2><p class="sub">Cada círculo es uno de los cuatro. Relleno: fue. Con aro: se quedó al after.</p>
+<div class="chips" id="ch"></div><div class="leg" id="lg"></div><div id="tl"></div></section>
+<section><div class="k">03 · Premios</div><h2>Los que salen de la tabla</h2><p class="sub">Y abajo, las categorías que quedan para votar en el grupo.</p><div class="aw" id="aw"></div></section>
+<section class="case"><div class="k">04 · Zona de descenso</div><h2>El caso Bernardo</h2><p class="sub">¿Merece ir a Mar del Plata? La evidencia, para debatir.</p><div class="nums" id="bn"></div>
+<div class="col con"><h3 style="color:var(--b)">En contra</h3><ul><li>La asistencia más baja de los cuatro.</li><li>Faltó a los dos Emi Galván, a Emi Demarco y a Fuego de Vida Aniversario.</li><li>En los cumples de Manteca y de Palmieri estuvo un rato y se fue: 1 punto en vez de 4 cada noche.</li><li>Un solo after en todo el año.</li><li>Palmieri en el grupo: “fue el peor del año, lejos”.</li></ul></div>
+<div class="col pro"><h3 style="color:var(--lime)">A favor</h3><ul><li>Organizó la fiesta de Lulu y consiguió la mesa VIP de Crobar.</li><li>Aguantó el after del 4/10 hasta el final con los otros tres.</li><li>Viajó a Brasil en enero.</li><li>Su defensa: “fueron todas de progre”.</li></ul></div>
+<div class="q"><b>¿Va a Mar del Plata?</b><div class="vb"><button class="y" onclick="vt(1)">Va</button><button class="n" onclick="vt(0)">No va</button></div><div class="vr" id="vr"></div></div></section>
+<section><div class="k">05 · Reglamento</div><h2>Cómo se puntúa</h2><p class="sub">Para que nadie diga que no sabía.</p><div class="rules">
+<div><span>Fue a la fiesta grupal</span><b>+3</b></div><div><span>Se quedó al after</span><b>+5</b></div><div><span>Fiesta de viaje con el grupo</span><b>+5</b></div><div><span>Fiesta individual, sin la MDB</span><b>+1,5</b></div><div><span>Fue pero se fue antes</span><b>+1</b></div><div><span>No fue o estaba de viaje</span><b>0</b></div></div>
+<h2 style="margin-top:34px">Los bonus, uno por uno</h2><p class="sub">Se suman aparte de los puntos por fiesta. Qué son y a quién le tocó cada uno.</p>
+<div class="bx"><div class="bh"><b>MDB completa</b><i>+1</i></div><p>Un punto extra para cada uno en las noches que fueron los cuatro. Pasó 5 veces, así que todos tienen +5 por esto (ya incluido en “Fiestas y afters”).</p></div>
+<div class="bx"><div class="bh"><b>Organizador o anfitrión</b><i>+2 por noche</i></div><p>Para el que esa noche puso el depto o el auto, compró las entradas de todos o consiguió la mesa.</p><p class="who">Palmieri 5 noches (+10) · Simón 2 (+4) · Manteca 2 (+4) · Bernardo 2 (+4)</p></div>
+<div class="bx"><div class="bh"><b>Mayor presencia</b><i>+5</i></div><p>Premio único de fin de año al que fue a más fiestas grupales.</p><p class="who">Palmieri, con 15</p></div>
+<div class="bx"><div class="bh"><b>Bono de temporada</b><i>+5</i></div><p>Reconocimiento por el rol que cada uno sostuvo todo el año.</p><p class="who">Simón: puso el auto y la logística · Manteca: el que más se bancó la gira · Palmieri: organizó y puso el depto · Bernardo: no lo recibe</p></div>
+<div class="bx"><div class="bh"><b>Navidad</b><i>+2 / −2</i></div><p>Suma el que va directo al after el 24; resta el que elige cachengue.</p><p class="who">Simón y Manteca +2 · Palmieri y Bernardo −2</p></div>
+<p class="foot">Armado con el historial del grupo y las correcciones de Simón. Los reclamos, por escrito y en el grupo.</p></section>
+<script>
+const D={"people": [{"n": "Simón", "tot": 91.0, "grup": 14, "ind": 4, "aft": 5, "falt": 2, "org": 2, "temp": 5, "nav": 2, "pres": 0, "base": 80.0, "asis": 88}, {"n": "Manteca", "tot": 84.5, "grup": 14, "ind": 1, "aft": 5, "falt": 4, "org": 2, "temp": 5, "nav": 2, "pres": 0, "base": 73.5, "asis": 78}, {"n": "Palmieri", "tot": 85, "grup": 15, "ind": 0, "aft": 3, "falt": 3, "org": 5, "temp": 5, "nav": -2, "pres": 5, "base": 67, "asis": 83}, {"n": "Bernardo", "tot": 48.5, "grup": 12, "ind": 3, "aft": 1, "falt": 5, "org": 2, "temp": 0, "nav": -2, "pres": 0, "base": 46.5, "asis": 71}], "evs": [{"d": "04/01", "f": "La del Gordo", "l": "Brasil", "t": "Viaje", "a": ["Fue", "No fue", "Fue", "Fue"], "af": [0, 0, 0, 0], "p": [5, 0, 5, 5], "full": false}, {"d": "10/01", "f": "Salida de enero", "l": "A confirmar (¿Brasil?)", "t": "Fiesta", "a": ["Fue", "No fue", "Fue", "Fue"], "af": [0, 0, 0, 0], "p": [3, 0, 3, 3], "full": false}, {"d": "07/03", "f": "Fuego de Vida", "l": "A confirmar", "t": "Fiesta", "a": ["Fue", "Fue", "No fue", "No fue"], "af": [0, 0, 0, 0], "p": [3, 3, 0, 0], "full": false}, {"d": "22/03", "f": "Sasha & John Digweed", "l": "A confirmar", "t": "Individual", "a": ["Fue", null, null, null], "af": [0, 0, 0, 0], "p": [1.5, 0, 0, 0], "full": false}, {"d": "04/04", "f": "Strong", "l": "La Galería (Luján)", "t": "Fiesta", "a": ["No fue", "Fue", "No fue", "Fue"], "af": [0, 0, 0, 0], "p": [0, 3, 0, 3], "full": false}, {"d": "11/04", "f": "Cassian", "l": "Oasis", "t": "Fiesta", "a": ["Fue", "Fue", "Fue", "Fue"], "af": [0, 0, 0, 0], "p": [4, 4, 4, 4], "full": true}, {"d": "16/05", "f": "Fuego de Vida", "l": "Chinito (CABA)", "t": "Fiesta", "a": ["Fue", "Fue", "Fue", "Fue"], "af": [0, 0, 0, 0], "p": [4, 4, 4, 4], "full": true}, {"d": "23/05", "f": "La Biblioteca", "l": "La Biblioteca (CABA)", "t": "Fiesta", "a": ["Fue", "No fue", "No fue", "Fue"], "af": [0, 0, 0, 0], "p": [3, 0, 0, 3], "full": false}, {"d": "23/05", "f": "Las Mañanitas (5 a 10am)", "l": "Las Mañanitas (Luján)", "t": "Individual", "a": [null, "Fue", null, null], "af": [0, 0, 0, 0], "p": [0, 1.5, 0, 0], "full": false}, {"d": "20/06", "f": "Emi Galván", "l": "A confirmar", "t": "Fiesta", "a": ["Fue", "Fue", "Fue", "No fue"], "af": [0, 0, 0, 0], "p": [3, 3, 3, 0], "full": false}, {"d": "04/07", "f": "Khen", "l": "CABA", "t": "Fiesta", "a": ["De viaje", "Fue", "Fue", "Fue"], "af": [0, 0, 0, 0], "p": [0, 3, 3, 3], "full": false}, {"d": "11/07", "f": "Kolombo", "l": "Kolombo", "t": "Fiesta", "a": ["De viaje", "Fue", "Fue", "Fue"], "af": [0, 0, 0, 0], "p": [0, 3, 3, 3], "full": false}, {"d": "11/07", "f": "Pijama Bros", "l": "Mallorca", "t": "Individual", "a": ["Fue", null, null, null], "af": [0, 0, 0, 0], "p": [1.5, 0, 0, 0], "full": false}, {"d": "13/07", "f": "Anyma", "l": "UNVRS (Ibiza)", "t": "Individual", "a": ["Fue", null, null, null], "af": [0, 0, 0, 0], "p": [1.5, 0, 0, 0], "full": false}, {"d": "25/07", "f": "Elkee", "l": "Palacio Alsina", "t": "Fiesta", "a": ["Fue", "Fue", "Fue", "De viaje"], "af": [1, 1, 1, 0], "p": [8, 8, 8, 0], "full": false}, {"d": "29/08", "f": "Emi Demarco", "l": "The Bow (Bayside)", "t": "Fiesta", "a": ["Fue", "Fue", "Fue", "No fue"], "af": [1, 1, 0, 0], "p": [8, 8, 3, 0], "full": false}, {"d": "12/09", "f": "Fuego de Vida Aniversario", "l": "Luján", "t": "Fiesta", "a": ["Fue", "Fue", "Fue", "No fue"], "af": [1, 1, 0, 0], "p": [8, 8, 3, 0], "full": false}, {"d": "26/09", "f": "Kevin de Vries", "l": "Mandarine", "t": "Fiesta", "a": ["No fue", "No fue", "Fue", "Fue"], "af": [0, 0, 0, 0], "p": [0, 0, 3, 3], "full": false}, {"d": "03/10", "f": "Cumple de Manteca", "l": "Crobar (mesa VIP)", "t": "Fiesta", "a": ["Fue", "Fue", "Fue", "Se fue antes"], "af": [1, 1, 1, 1], "p": [9, 9, 9, 6], "full": true}, {"d": "03/10", "f": "Miss Monique", "l": "Mandarine", "t": "Individual", "a": [null, null, null, "Fue"], "af": [0, 0, 0, 0], "p": [0, 0, 0, 1.5], "full": false}, {"d": "07/11", "f": "Emi Galván", "l": "The Bow", "t": "Fiesta", "a": ["Fue", "Fue", "Fue", "No fue"], "af": [1, 1, 1, 0], "p": [8, 8, 8, 0], "full": false}, {"d": "14/11", "f": "Creamfields", "l": "Creamfields", "t": "Individual", "a": [null, null, null, "Fue"], "af": [0, 0, 0, 0], "p": [0, 0, 0, 1.5], "full": false}, {"d": "20/11", "f": "Cumple de Palmieri (Collyn)", "l": "Crobar", "t": "Fiesta", "a": ["Fue", "Fue", "Fue", "Se fue antes"], "af": [0, 0, 0, 0], "p": [4, 4, 4, 1], "full": true}, {"d": "11/12", "f": "Vértice (la jodita de Ber)", "l": "Lulu (Palermo)", "t": "Fiesta", "a": ["Fue", "Fue", "Fue", "Fue"], "af": [0, 0, 0, 0], "p": [4, 4, 4, 4], "full": true}, {"d": "s/f", "f": "Argy", "l": "A confirmar", "t": "Individual", "a": [null, null, null, "Fue"], "af": [0, 0, 0, 0], "p": [0, 0, 0, 1.5], "full": false}, {"d": "s/f", "f": "Henri Bergmann", "l": "A confirmar", "t": "Individual", "a": ["Fue", null, null, null], "af": [0, 0, 0, 0], "p": [1.5, 0, 0, 0], "full": false}]};const C=['var(--s)','var(--m)','var(--p)','var(--b)'],I=['S','M','P','B'];
+const f=n=>String(n).replace('.',',');const $=id=>document.getElementById(id);
+const g=D.evs.filter(e=>e.t!='Individual'),full=g.filter(e=>e.full).length,an=D.evs.filter(e=>e.af.some(x=>x)).length;
+$('st').innerHTML=[[g.length,'salidas grupales'],[an,'noches con after'],[full,'MDB completa']].map(x=>`<div class="stat"><b>${x[0]}</b><i>${x[1]}</i></div>`).join('');
+const ord=D.people.map((p,i)=>({...p,i})).sort((a,b)=>b.tot-a.tot),mx=ord[0].tot,med=['1','2','3','4'];
+$('rk').innerHTML=ord.map((p,k)=>`<div class="row ${k==3?'last':''}" onclick="this.querySelector('.det').hidden^=1"><div class="top"><div class="pos">${med[k]}</div><div class="nm">${p.n}<small>${p.grup} grupales · ${p.aft} afters · ${p.asis}% asistencia</small></div><div class="tt" style="color:${C[p.i]}">${f(p.tot)}</div></div><div class="bar"><i style="width:${100*p.tot/mx}%;background:${C[p.i]}"></i></div>${k==3?'<span class="tag">Zona de descenso</span>':''}<div class="det"><span>Fiestas y afters <b>${f(p.base)}</b></span><span>Organizador (${p.org} noches) <b>+${p.org*2}</b></span><span>Individuales <b>${p.ind}</b></span><span>Bono de temporada <b>+${p.temp}</b></span><span>Faltazos <b>${p.falt}</b></span><span>Mayor presencia <b>+${p.pres}</b></span><span></span><span>Navidad <b>${p.nav>0?'+':'−'}${Math.abs(p.nav)}</b></span></div></div>`).join('');
+const cls=(e,k)=>{const a=e.a[k];return (a=='Fue'?'':a=='Se fue antes'?'an':a=='De viaje'?'vi':a=='No fue'?'no':'bl')+(e.af[k]?' af':'')};
+let sel=-1;
+function tl(){$('tl').innerHTML=D.evs.map(e=>{const on=sel<0||e.a[sel]=='Fue'||e.a[sel]=='Se fue antes';return `<div class="ev ${e.full?'full':''} ${on?'':'dim'}"><div class="d">${e.d}</div><div class="f">${e.f}${e.full?' <span class="badge">· los 4</span>':''}${e.t=='Individual'?' <span class="badge" style="color:var(--mut)">· individual</span>':''}<small>${e.l}${sel>=0&&on?' · '+f(e.p[sel])+' pts':''}</small></div><div class="dots">${I.map((x,k)=>`<div class="dot ${cls(e,k)}" style="background:${C[k]}">${x}</div>`).join('')}</div></div>`}).join('')}
+$('ch').innerHTML=['Todos',...D.people.map(p=>p.n)].map((n,k)=>`<button class="chip ${k==0?'on':''}" onclick="sel=${k-1};document.querySelectorAll('.chip').forEach((c,j)=>c.classList.toggle('on',j==${k}));tl()">${n}</button>`).join('');
+$('lg').innerHTML=`<span><i class="dot" style="background:#ddd"></i>fue</span><span><i class="dot an" style="background:#ddd"></i>se fue antes</span><span><i class="dot no"></i>no fue</span><span><i class="dot vi"></i>de viaje</span>`+D.people.map((p,k)=>`<span><b style="color:${C[k]}">${I[k]}</b> ${p.n}</span>`).join('');tl();
+const best=(key,min)=>{const v=(min?Math.min:Math.max)(...D.people.map(p=>p[key]));return [D.people.filter(p=>p[key]==v).map(p=>p.n).join(' y '),v]};
+const A=[['🏆','Rockstar del año',best('tot'),'puntos'],['📍','Mayor presencia',best('grup'),'fiestas grupales'],['🌅','Rey del after',best('aft'),'afters'],['🚪','Faltador serial',best('falt'),'faltazos'],['🎧','Más salidas por su cuenta',best('ind'),'individuales'],['📉','Decepción del año',best('tot',1),'puntos']];
+$('aw').innerHTML=A.map(a=>`<div class="a"><div class="e">${a[0]}</div><div class="t">${a[1]}</div><div class="w">${a[2][0]}</div><div class="c">${f(a[2][1])} ${a[3]}</div></div>`).join('')+['Promesa 2027','Revelación del año','Trayectoria','Mejor regreso del año'].map(t=>`<div class="a vote"><div class="e">🗳️</div><div class="t">${t}</div><div class="w">A votar</div></div>`).join('');
+const b=D.people[3],t3=ord[2].tot;
+$('bn').innerHTML=[[f(b.tot),'puntos, último'],[f(t3-b.tot),'puntos abajo del tercero'],[b.grup+' de '+(b.grup+b.falt),'grupales ('+b.asis+'%)'],[b.falt,'faltazos'],[b.aft,'after en el año'],['2','noches que se fue antes']].map(x=>`<div class="num"><b>${x[0]}</b><i>${x[1]}</i></div>`).join('');
+function vt(v){$('vr').textContent=v?'Tu voto: VA. Mandalo al grupo y que se haga cargo.':'Tu voto: NO VA. Mandalo al grupo y sostenelo.'}
+document.querySelectorAll('.det').forEach(d=>d.hidden=true);
+</script></body></html>
